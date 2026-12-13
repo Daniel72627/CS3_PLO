@@ -1,0 +1,5 @@
+from_node,to_node,minutes,one_way
+0,1,4.5,N
+1,2,3.0,Y
+0,3,7.2,N
+3,2,2.1,N

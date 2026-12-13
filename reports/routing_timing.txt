@@ -1,0 +1,1 @@
+Routing 1000 samples: median 0.145 ms, p95 0.298 ms, max 3.861 ms

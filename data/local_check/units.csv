@@ -1,0 +1,4 @@
+unit_id,type,status,station_node
+AMB-A,ambulance,available,0
+AMB-B,ambulance,available,1
+AMB-C,ambulance,on scene,2

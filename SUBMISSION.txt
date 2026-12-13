@@ -1,0 +1,18 @@
+COSC 2336 - RapidResponse
+Planned private repository: https://github.com/Daniel72627/CS3_PLO
+The repository must still be created, populated, shared with the instructor, and the required Git workflow completed.
+
+Reports:
+- reports/Part_A_Design_Report.pdf
+- reports/Part_C_Reflection.pdf (review and update with your actual feedback and verification)
+- reports/Part_C_Benchmark.pdf
+- reports/benchmark.png and reports/benchmark.csv
+- reports/local_diff_status.txt and reports/local_diff.txt (independent example only)
+
+Before submission:
+1. Review and revise the code and writing to comply with the course's academic integrity rules.
+2. Create the private repository from the starter template and complete the required real commits and PRs.
+3. Run bash scripts/collect-reports.sh (or run the GitHub Actions workflow), inspect the actual JUnit, JaCoCo and SpotBugs results, and commit the generated reports.
+4. Place the instructor's calls_small.csv and expected_output.txt in data/ and run bash scripts/verify-dispatch.sh official.
+5. Complete the IDE debugging exercise and record the actual observation and instructor feedback in the README/reflection.
+6. Submit the repo link and report PDFs to the LMS.

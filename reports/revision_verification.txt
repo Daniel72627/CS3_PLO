@@ -1,0 +1,9 @@
+Revision check
+Production sources: javac --release 17 -g -Xlint:all -Werror: PASS.
+Full dataset: 10,000 output lines, zero stderr lines; byte-for-byte match with the previously independently checked full output.
+Hand-checked local fixture: PASS, empty diff.
+Official instructor comparison: NOT RUN; instructor files not supplied.
+Maven, JUnit 5, JaCoCo and SpotBugs: NOT RUN; Maven and dependencies unavailable, download attempt failed (DNS).
+27/27 test methods passed the temporary local assertion runner (not official JUnit).
+Routing: 1,000 sampled queries; median 0.145 ms, p95 0.298 ms, maximum 3.861 ms; all under 50 ms.
+Actual jdb trace: route mutation reproduced before fix and prevented after fix; transcript included.

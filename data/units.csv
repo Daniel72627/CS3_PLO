@@ -1,0 +1,2001 @@
+unit_id,type,status,station_node
+AMB-0001,ambulance,available,23
+PAT-0002,patrol car,on scene,164
+FIR-0003,fire engine,on scene,487
+PAT-0004,patrol car,available,439
+FIR-0005,fire engine,available,218
+FIR-0006,fire engine,available,300
+AMB-0007,ambulance,available,310
+AMB-0008,ambulance,available,378
+AMB-0009,ambulance,available,125
+AMB-0010,ambulance,on scene,157
+FIR-0011,fire engine,available,427
+AMB-0012,ambulance,on scene,499
+FIR-0013,fire engine,available,352
+FIR-0014,fire engine,available,24
+AMB-0015,ambulance,on scene,16
+PAT-0016,patrol car,en route,481
+PAT-0017,patrol car,available,168
+PAT-0018,patrol car,available,32
+AMB-0019,ambulance,on scene,204
+FIR-0020,fire engine,available,475
+FIR-0021,fire engine,available,469
+AMB-0022,ambulance,available,400
+AMB-0023,ambulance,available,275
+AMB-0024,ambulance,available,216
+AMB-0025,ambulance,on scene,93
+PAT-0026,patrol car,available,275
+FIR-0027,fire engine,en route,157
+AMB-0028,ambulance,available,350
+PAT-0029,patrol car,available,156
+AMB-0030,ambulance,en route,341
+PAT-0031,patrol car,on scene,76
+PAT-0032,patrol car,en route,390
+PAT-0033,patrol car,available,96
+FIR-0034,fire engine,en route,154
+AMB-0035,ambulance,available,237
+AMB-0036,ambulance,en route,379
+PAT-0037,patrol car,available,470
+AMB-0038,ambulance,en route,39
+AMB-0039,ambulance,en route,490
+FIR-0040,fire engine,en route,53
+FIR-0041,fire engine,en route,83
+FIR-0042,fire engine,out of service,479
+FIR-0043,fire engine,on scene,478
+PAT-0044,patrol car,available,120
+AMB-0045,ambulance,out of service,186
+PAT-0046,patrol car,en route,69
+PAT-0047,patrol car,en route,353
+AMB-0048,ambulance,available,78
+AMB-0049,ambulance,available,494
+AMB-0050,ambulance,available,76
+FIR-0051,fire engine,on scene,495
+AMB-0052,ambulance,available,358
+PAT-0053,patrol car,available,51
+PAT-0054,patrol car,en route,476
+PAT-0055,patrol car,available,309
+PAT-0056,patrol car,available,141
+PAT-0057,patrol car,available,167
+AMB-0058,ambulance,available,192
+FIR-0059,fire engine,en route,155
+AMB-0060,ambulance,en route,168
+PAT-0061,patrol car,out of service,48
+FIR-0062,fire engine,available,0
+AMB-0063,ambulance,en route,91
+PAT-0064,patrol car,available,421
+FIR-0065,fire engine,available,416
+AMB-0066,ambulance,en route,128
+PAT-0067,patrol car,available,265
+AMB-0068,ambulance,on scene,201
+FIR-0069,fire engine,available,275
+AMB-0070,ambulance,available,110
+AMB-0071,ambulance,on scene,274
+AMB-0072,ambulance,on scene,104
+AMB-0073,ambulance,en route,450
+PAT-0074,patrol car,available,320
+FIR-0075,fire engine,available,189
+PAT-0076,patrol car,on scene,473
+PAT-0077,patrol car,available,236
+FIR-0078,fire engine,available,302
+FIR-0079,fire engine,available,330
+FIR-0080,fire engine,en route,95
+AMB-0081,ambulance,on scene,344
+PAT-0082,patrol car,available,159
+FIR-0083,fire engine,available,301
+PAT-0084,patrol car,en route,355
+PAT-0085,patrol car,available,353
+AMB-0086,ambulance,available,464
+FIR-0087,fire engine,available,259
+FIR-0088,fire engine,available,438
+AMB-0089,ambulance,available,305
+FIR-0090,fire engine,en route,15
+FIR-0091,fire engine,on scene,396
+AMB-0092,ambulance,available,264
+AMB-0093,ambulance,available,227
+AMB-0094,ambulance,en route,395
+FIR-0095,fire engine,available,294
+FIR-0096,fire engine,en route,312
+FIR-0097,fire engine,on scene,81
+PAT-0098,patrol car,on scene,338
+AMB-0099,ambulance,available,222
+FIR-0100,fire engine,available,199
+AMB-0101,ambulance,on scene,404
+FIR-0102,fire engine,en route,295
+PAT-0103,patrol car,en route,114
+FIR-0104,fire engine,available,331
+PAT-0105,patrol car,en route,106
+PAT-0106,patrol car,available,475
+FIR-0107,fire engine,available,126
+PAT-0108,patrol car,available,86
+AMB-0109,ambulance,available,5
+PAT-0110,patrol car,en route,197
+PAT-0111,patrol car,available,337
+AMB-0112,ambulance,on scene,180
+PAT-0113,patrol car,available,387
+FIR-0114,fire engine,available,59
+PAT-0115,patrol car,available,381
+PAT-0116,patrol car,out of service,205
+FIR-0117,fire engine,on scene,438
+AMB-0118,ambulance,available,123
+PAT-0119,patrol car,available,147
+PAT-0120,patrol car,out of service,147
+FIR-0121,fire engine,available,83
+FIR-0122,fire engine,en route,475
+FIR-0123,fire engine,available,488
+AMB-0124,ambulance,en route,177
+PAT-0125,patrol car,available,304
+AMB-0126,ambulance,out of service,417
+FIR-0127,fire engine,en route,201
+PAT-0128,patrol car,on scene,90
+AMB-0129,ambulance,on scene,37
+FIR-0130,fire engine,available,481
+PAT-0131,patrol car,on scene,243
+AMB-0132,ambulance,en route,43
+PAT-0133,patrol car,available,442
+PAT-0134,patrol car,available,66
+AMB-0135,ambulance,on scene,61
+PAT-0136,patrol car,on scene,458
+PAT-0137,patrol car,available,103
+PAT-0138,patrol car,en route,43
+AMB-0139,ambulance,en route,13
+PAT-0140,patrol car,on scene,258
+PAT-0141,patrol car,available,225
+AMB-0142,ambulance,en route,122
+FIR-0143,fire engine,out of service,481
+AMB-0144,ambulance,available,247
+AMB-0145,ambulance,en route,350
+AMB-0146,ambulance,available,389
+AMB-0147,ambulance,en route,296
+AMB-0148,ambulance,available,382
+AMB-0149,ambulance,available,467
+FIR-0150,fire engine,available,447
+PAT-0151,patrol car,on scene,454
+PAT-0152,patrol car,available,486
+AMB-0153,ambulance,on scene,293
+AMB-0154,ambulance,en route,120
+FIR-0155,fire engine,en route,255
+FIR-0156,fire engine,available,318
+PAT-0157,patrol car,on scene,347
+AMB-0158,ambulance,available,154
+FIR-0159,fire engine,en route,177
+AMB-0160,ambulance,available,135
+FIR-0161,fire engine,on scene,340
+FIR-0162,fire engine,available,94
+AMB-0163,ambulance,on scene,10
+FIR-0164,fire engine,available,388
+AMB-0165,ambulance,available,476
+PAT-0166,patrol car,en route,33
+AMB-0167,ambulance,available,44
+AMB-0168,ambulance,on scene,375
+PAT-0169,patrol car,on scene,321
+PAT-0170,patrol car,en route,34
+PAT-0171,patrol car,available,308
+PAT-0172,patrol car,out of service,66
+AMB-0173,ambulance,available,398
+AMB-0174,ambulance,available,458
+AMB-0175,ambulance,available,52
+PAT-0176,patrol car,available,274
+AMB-0177,ambulance,available,251
+PAT-0178,patrol car,available,40
+AMB-0179,ambulance,en route,389
+FIR-0180,fire engine,available,293
+FIR-0181,fire engine,available,162
+FIR-0182,fire engine,en route,95
+AMB-0183,ambulance,en route,17
+FIR-0184,fire engine,on scene,107
+AMB-0185,ambulance,en route,100
+PAT-0186,patrol car,available,378
+FIR-0187,fire engine,en route,362
+AMB-0188,ambulance,on scene,34
+PAT-0189,patrol car,available,134
+PAT-0190,patrol car,available,165
+AMB-0191,ambulance,en route,489
+PAT-0192,patrol car,on scene,497
+PAT-0193,patrol car,available,419
+PAT-0194,patrol car,en route,33
+PAT-0195,patrol car,available,339
+FIR-0196,fire engine,available,383
+PAT-0197,patrol car,on scene,303
+FIR-0198,fire engine,en route,130
+PAT-0199,patrol car,available,187
+PAT-0200,patrol car,available,83
+FIR-0201,fire engine,out of service,401
+PAT-0202,patrol car,en route,447
+PAT-0203,patrol car,en route,72
+FIR-0204,fire engine,available,73
+FIR-0205,fire engine,on scene,59
+FIR-0206,fire engine,available,127
+AMB-0207,ambulance,available,146
+AMB-0208,ambulance,available,196
+AMB-0209,ambulance,available,191
+AMB-0210,ambulance,available,420
+PAT-0211,patrol car,on scene,446
+FIR-0212,fire engine,available,426
+FIR-0213,fire engine,on scene,454
+PAT-0214,patrol car,en route,139
+AMB-0215,ambulance,available,380
+AMB-0216,ambulance,available,168
+FIR-0217,fire engine,available,14
+PAT-0218,patrol car,en route,456
+PAT-0219,patrol car,available,346
+PAT-0220,patrol car,on scene,144
+FIR-0221,fire engine,available,391
+AMB-0222,ambulance,available,56
+PAT-0223,patrol car,available,38
+AMB-0224,ambulance,out of service,498
+AMB-0225,ambulance,available,396
+AMB-0226,ambulance,available,236
+FIR-0227,fire engine,available,450
+AMB-0228,ambulance,en route,52
+FIR-0229,fire engine,available,391
+AMB-0230,ambulance,available,38
+PAT-0231,patrol car,available,53
+AMB-0232,ambulance,available,294
+AMB-0233,ambulance,available,304
+FIR-0234,fire engine,en route,491
+PAT-0235,patrol car,on scene,45
+AMB-0236,ambulance,en route,18
+FIR-0237,fire engine,available,54
+AMB-0238,ambulance,available,438
+FIR-0239,fire engine,en route,54
+FIR-0240,fire engine,available,312
+FIR-0241,fire engine,available,481
+AMB-0242,ambulance,available,416
+PAT-0243,patrol car,en route,86
+FIR-0244,fire engine,available,133
+AMB-0245,ambulance,available,8
+AMB-0246,ambulance,on scene,327
+FIR-0247,fire engine,on scene,377
+PAT-0248,patrol car,on scene,351
+PAT-0249,patrol car,available,346
+FIR-0250,fire engine,available,246
+PAT-0251,patrol car,on scene,311
+PAT-0252,patrol car,available,99
+FIR-0253,fire engine,available,434
+FIR-0254,fire engine,out of service,435
+PAT-0255,patrol car,en route,268
+PAT-0256,patrol car,on scene,146
+PAT-0257,patrol car,available,393
+FIR-0258,fire engine,available,52
+AMB-0259,ambulance,available,380
+FIR-0260,fire engine,available,481
+FIR-0261,fire engine,available,271
+PAT-0262,patrol car,en route,92
+PAT-0263,patrol car,on scene,209
+AMB-0264,ambulance,available,440
+PAT-0265,patrol car,available,12
+AMB-0266,ambulance,available,349
+AMB-0267,ambulance,available,341
+PAT-0268,patrol car,out of service,22
+AMB-0269,ambulance,available,167
+FIR-0270,fire engine,en route,273
+FIR-0271,fire engine,available,162
+AMB-0272,ambulance,available,453
+PAT-0273,patrol car,available,51
+PAT-0274,patrol car,available,60
+PAT-0275,patrol car,on scene,111
+PAT-0276,patrol car,available,44
+FIR-0277,fire engine,available,57
+AMB-0278,ambulance,en route,473
+AMB-0279,ambulance,en route,188
+PAT-0280,patrol car,en route,76
+PAT-0281,patrol car,available,187
+PAT-0282,patrol car,en route,350
+FIR-0283,fire engine,en route,445
+PAT-0284,patrol car,available,462
+AMB-0285,ambulance,available,307
+PAT-0286,patrol car,available,116
+AMB-0287,ambulance,on scene,472
+PAT-0288,patrol car,available,418
+PAT-0289,patrol car,available,201
+FIR-0290,fire engine,en route,313
+PAT-0291,patrol car,en route,472
+PAT-0292,patrol car,available,132
+PAT-0293,patrol car,available,71
+FIR-0294,fire engine,available,293
+FIR-0295,fire engine,available,366
+PAT-0296,patrol car,on scene,384
+AMB-0297,ambulance,en route,198
+AMB-0298,ambulance,en route,15
+FIR-0299,fire engine,available,103
+FIR-0300,fire engine,available,365
+PAT-0301,patrol car,en route,62
+PAT-0302,patrol car,en route,397
+AMB-0303,ambulance,on scene,397
+PAT-0304,patrol car,available,213
+AMB-0305,ambulance,on scene,150
+AMB-0306,ambulance,available,156
+FIR-0307,fire engine,en route,262
+PAT-0308,patrol car,available,265
+PAT-0309,patrol car,available,244
+FIR-0310,fire engine,out of service,495
+FIR-0311,fire engine,on scene,205
+FIR-0312,fire engine,out of service,27
+FIR-0313,fire engine,available,319
+FIR-0314,fire engine,out of service,61
+FIR-0315,fire engine,on scene,53
+PAT-0316,patrol car,available,184
+PAT-0317,patrol car,on scene,432
+PAT-0318,patrol car,out of service,187
+FIR-0319,fire engine,available,354
+PAT-0320,patrol car,en route,275
+AMB-0321,ambulance,available,288
+AMB-0322,ambulance,available,81
+PAT-0323,patrol car,on scene,160
+FIR-0324,fire engine,available,179
+AMB-0325,ambulance,en route,107
+FIR-0326,fire engine,available,279
+AMB-0327,ambulance,out of service,189
+FIR-0328,fire engine,on scene,61
+PAT-0329,patrol car,on scene,465
+FIR-0330,fire engine,available,163
+PAT-0331,patrol car,available,107
+AMB-0332,ambulance,en route,481
+AMB-0333,ambulance,available,364
+FIR-0334,fire engine,available,20
+PAT-0335,patrol car,en route,438
+PAT-0336,patrol car,en route,102
+FIR-0337,fire engine,out of service,33
+PAT-0338,patrol car,available,106
+AMB-0339,ambulance,on scene,294
+AMB-0340,ambulance,available,266
+PAT-0341,patrol car,on scene,66
+PAT-0342,patrol car,available,417
+PAT-0343,patrol car,on scene,34
+FIR-0344,fire engine,available,69
+PAT-0345,patrol car,on scene,313
+AMB-0346,ambulance,available,14
+FIR-0347,fire engine,available,69
+FIR-0348,fire engine,available,68
+AMB-0349,ambulance,on scene,305
+AMB-0350,ambulance,available,391
+AMB-0351,ambulance,available,469
+FIR-0352,fire engine,available,400
+FIR-0353,fire engine,available,97
+PAT-0354,patrol car,available,346
+AMB-0355,ambulance,on scene,33
+FIR-0356,fire engine,on scene,376
+FIR-0357,fire engine,available,55
+AMB-0358,ambulance,available,351
+PAT-0359,patrol car,on scene,13
+AMB-0360,ambulance,available,491
+AMB-0361,ambulance,available,349
+PAT-0362,patrol car,available,342
+AMB-0363,ambulance,available,372
+PAT-0364,patrol car,en route,443
+AMB-0365,ambulance,available,363
+PAT-0366,patrol car,en route,127
+PAT-0367,patrol car,available,285
+PAT-0368,patrol car,available,278
+PAT-0369,patrol car,on scene,206
+AMB-0370,ambulance,out of service,379
+AMB-0371,ambulance,available,405
+PAT-0372,patrol car,available,176
+AMB-0373,ambulance,en route,169
+FIR-0374,fire engine,en route,14
+FIR-0375,fire engine,en route,180
+AMB-0376,ambulance,available,452
+FIR-0377,fire engine,out of service,113
+FIR-0378,fire engine,out of service,56
+AMB-0379,ambulance,on scene,479
+FIR-0380,fire engine,en route,418
+PAT-0381,patrol car,available,248
+AMB-0382,ambulance,en route,329
+FIR-0383,fire engine,en route,280
+FIR-0384,fire engine,available,112
+FIR-0385,fire engine,available,329
+AMB-0386,ambulance,out of service,373
+FIR-0387,fire engine,available,228
+AMB-0388,ambulance,on scene,408
+AMB-0389,ambulance,available,83
+FIR-0390,fire engine,available,151
+FIR-0391,fire engine,available,12
+PAT-0392,patrol car,on scene,6
+FIR-0393,fire engine,on scene,22
+AMB-0394,ambulance,available,352
+FIR-0395,fire engine,available,200
+FIR-0396,fire engine,available,31
+FIR-0397,fire engine,en route,477
+AMB-0398,ambulance,en route,228
+PAT-0399,patrol car,on scene,357
+AMB-0400,ambulance,en route,427
+FIR-0401,fire engine,available,414
+FIR-0402,fire engine,available,370
+FIR-0403,fire engine,available,233
+AMB-0404,ambulance,available,366
+AMB-0405,ambulance,available,437
+AMB-0406,ambulance,en route,11
+AMB-0407,ambulance,en route,300
+PAT-0408,patrol car,on scene,93
+PAT-0409,patrol car,en route,376
+AMB-0410,ambulance,en route,298
+FIR-0411,fire engine,on scene,394
+AMB-0412,ambulance,available,254
+FIR-0413,fire engine,on scene,110
+AMB-0414,ambulance,out of service,6
+FIR-0415,fire engine,available,425
+AMB-0416,ambulance,available,487
+PAT-0417,patrol car,en route,66
+AMB-0418,ambulance,en route,84
+PAT-0419,patrol car,on scene,273
+PAT-0420,patrol car,on scene,42
+PAT-0421,patrol car,available,337
+AMB-0422,ambulance,out of service,413
+PAT-0423,patrol car,available,213
+AMB-0424,ambulance,en route,277
+PAT-0425,patrol car,available,111
+FIR-0426,fire engine,available,363
+PAT-0427,patrol car,available,285
+FIR-0428,fire engine,available,290
+PAT-0429,patrol car,available,159
+AMB-0430,ambulance,on scene,259
+PAT-0431,patrol car,on scene,140
+PAT-0432,patrol car,on scene,268
+AMB-0433,ambulance,on scene,170
+FIR-0434,fire engine,on scene,20
+PAT-0435,patrol car,en route,213
+FIR-0436,fire engine,on scene,222
+PAT-0437,patrol car,available,173
+PAT-0438,patrol car,available,481
+FIR-0439,fire engine,available,368
+AMB-0440,ambulance,available,399
+AMB-0441,ambulance,en route,354
+PAT-0442,patrol car,on scene,368
+PAT-0443,patrol car,available,119
+PAT-0444,patrol car,available,476
+PAT-0445,patrol car,out of service,287
+AMB-0446,ambulance,available,373
+PAT-0447,patrol car,available,315
+PAT-0448,patrol car,available,115
+PAT-0449,patrol car,en route,497
+PAT-0450,patrol car,available,5
+FIR-0451,fire engine,on scene,280
+PAT-0452,patrol car,available,128
+FIR-0453,fire engine,available,238
+FIR-0454,fire engine,available,225
+AMB-0455,ambulance,available,122
+AMB-0456,ambulance,available,436
+AMB-0457,ambulance,available,65
+AMB-0458,ambulance,on scene,428
+FIR-0459,fire engine,en route,42
+PAT-0460,patrol car,on scene,455
+FIR-0461,fire engine,available,193
+PAT-0462,patrol car,en route,97
+FIR-0463,fire engine,out of service,398
+PAT-0464,patrol car,available,346
+FIR-0465,fire engine,en route,136
+AMB-0466,ambulance,en route,407
+PAT-0467,patrol car,available,275
+AMB-0468,ambulance,available,242
+PAT-0469,patrol car,out of service,318
+FIR-0470,fire engine,en route,320
+FIR-0471,fire engine,available,423
+FIR-0472,fire engine,out of service,403
+PAT-0473,patrol car,on scene,207
+FIR-0474,fire engine,available,28
+AMB-0475,ambulance,available,222
+AMB-0476,ambulance,en route,353
+AMB-0477,ambulance,available,228
+PAT-0478,patrol car,available,458
+FIR-0479,fire engine,available,253
+PAT-0480,patrol car,en route,157
+FIR-0481,fire engine,available,183
+FIR-0482,fire engine,available,59
+PAT-0483,patrol car,available,344
+PAT-0484,patrol car,available,343
+FIR-0485,fire engine,en route,218
+PAT-0486,patrol car,en route,80
+FIR-0487,fire engine,available,416
+FIR-0488,fire engine,available,360
+FIR-0489,fire engine,on scene,290
+FIR-0490,fire engine,available,390
+FIR-0491,fire engine,available,473
+PAT-0492,patrol car,en route,23
+AMB-0493,ambulance,en route,452
+AMB-0494,ambulance,on scene,425
+AMB-0495,ambulance,on scene,33
+PAT-0496,patrol car,en route,174
+AMB-0497,ambulance,available,352
+FIR-0498,fire engine,en route,156
+FIR-0499,fire engine,available,410
+PAT-0500,patrol car,on scene,336
+FIR-0501,fire engine,out of service,494
+AMB-0502,ambulance,available,498
+PAT-0503,patrol car,on scene,458
+FIR-0504,fire engine,available,52
+PAT-0505,patrol car,available,385
+FIR-0506,fire engine,en route,295
+AMB-0507,ambulance,available,420
+AMB-0508,ambulance,available,341
+AMB-0509,ambulance,available,478
+AMB-0510,ambulance,available,244
+PAT-0511,patrol car,available,439
+PAT-0512,patrol car,available,412
+FIR-0513,fire engine,available,362
+FIR-0514,fire engine,available,465
+AMB-0515,ambulance,available,335
+FIR-0516,fire engine,available,344
+AMB-0517,ambulance,available,220
+PAT-0518,patrol car,on scene,222
+AMB-0519,ambulance,available,156
+FIR-0520,fire engine,en route,426
+PAT-0521,patrol car,out of service,369
+AMB-0522,ambulance,available,373
+FIR-0523,fire engine,available,54
+FIR-0524,fire engine,on scene,45
+AMB-0525,ambulance,available,118
+FIR-0526,fire engine,out of service,72
+FIR-0527,fire engine,en route,239
+PAT-0528,patrol car,available,5
+AMB-0529,ambulance,available,192
+PAT-0530,patrol car,available,241
+AMB-0531,ambulance,available,22
+AMB-0532,ambulance,available,286
+FIR-0533,fire engine,available,68
+FIR-0534,fire engine,out of service,141
+FIR-0535,fire engine,available,252
+FIR-0536,fire engine,available,445
+PAT-0537,patrol car,available,337
+AMB-0538,ambulance,en route,181
+PAT-0539,patrol car,available,111
+AMB-0540,ambulance,en route,96
+FIR-0541,fire engine,available,405
+AMB-0542,ambulance,en route,131
+FIR-0543,fire engine,en route,496
+FIR-0544,fire engine,available,452
+FIR-0545,fire engine,available,163
+FIR-0546,fire engine,en route,119
+PAT-0547,patrol car,available,5
+AMB-0548,ambulance,en route,213
+PAT-0549,patrol car,on scene,18
+AMB-0550,ambulance,on scene,288
+AMB-0551,ambulance,available,382
+AMB-0552,ambulance,available,0
+PAT-0553,patrol car,available,9
+FIR-0554,fire engine,en route,283
+PAT-0555,patrol car,en route,364
+PAT-0556,patrol car,available,449
+PAT-0557,patrol car,available,109
+FIR-0558,fire engine,available,48
+PAT-0559,patrol car,available,60
+FIR-0560,fire engine,available,263
+FIR-0561,fire engine,available,316
+AMB-0562,ambulance,available,95
+AMB-0563,ambulance,out of service,314
+AMB-0564,ambulance,on scene,76
+PAT-0565,patrol car,out of service,329
+AMB-0566,ambulance,en route,416
+PAT-0567,patrol car,available,155
+PAT-0568,patrol car,out of service,190
+PAT-0569,patrol car,available,483
+PAT-0570,patrol car,out of service,309
+AMB-0571,ambulance,available,498
+PAT-0572,patrol car,en route,239
+AMB-0573,ambulance,en route,305
+FIR-0574,fire engine,available,426
+PAT-0575,patrol car,en route,184
+AMB-0576,ambulance,available,103
+AMB-0577,ambulance,on scene,201
+AMB-0578,ambulance,available,447
+PAT-0579,patrol car,on scene,493
+PAT-0580,patrol car,en route,374
+FIR-0581,fire engine,on scene,492
+PAT-0582,patrol car,en route,211
+PAT-0583,patrol car,available,350
+AMB-0584,ambulance,en route,473
+PAT-0585,patrol car,en route,121
+PAT-0586,patrol car,on scene,288
+FIR-0587,fire engine,available,342
+FIR-0588,fire engine,en route,363
+PAT-0589,patrol car,available,487
+AMB-0590,ambulance,out of service,154
+AMB-0591,ambulance,available,329
+FIR-0592,fire engine,on scene,150
+AMB-0593,ambulance,on scene,160
+AMB-0594,ambulance,available,440
+FIR-0595,fire engine,available,405
+AMB-0596,ambulance,available,245
+AMB-0597,ambulance,available,61
+PAT-0598,patrol car,en route,169
+PAT-0599,patrol car,available,253
+FIR-0600,fire engine,available,53
+PAT-0601,patrol car,en route,192
+PAT-0602,patrol car,available,109
+PAT-0603,patrol car,available,453
+AMB-0604,ambulance,on scene,343
+AMB-0605,ambulance,available,377
+PAT-0606,patrol car,available,204
+FIR-0607,fire engine,available,24
+FIR-0608,fire engine,available,7
+PAT-0609,patrol car,available,494
+FIR-0610,fire engine,available,113
+FIR-0611,fire engine,available,395
+PAT-0612,patrol car,out of service,286
+AMB-0613,ambulance,available,84
+PAT-0614,patrol car,available,257
+AMB-0615,ambulance,available,256
+AMB-0616,ambulance,on scene,476
+AMB-0617,ambulance,en route,254
+PAT-0618,patrol car,en route,249
+FIR-0619,fire engine,on scene,35
+AMB-0620,ambulance,available,404
+FIR-0621,fire engine,available,496
+AMB-0622,ambulance,available,331
+PAT-0623,patrol car,available,473
+FIR-0624,fire engine,en route,276
+PAT-0625,patrol car,on scene,369
+FIR-0626,fire engine,on scene,155
+PAT-0627,patrol car,en route,371
+AMB-0628,ambulance,en route,475
+AMB-0629,ambulance,available,414
+PAT-0630,patrol car,available,266
+AMB-0631,ambulance,available,422
+FIR-0632,fire engine,on scene,416
+AMB-0633,ambulance,available,413
+AMB-0634,ambulance,en route,200
+FIR-0635,fire engine,en route,33
+FIR-0636,fire engine,available,444
+PAT-0637,patrol car,en route,161
+AMB-0638,ambulance,available,196
+PAT-0639,patrol car,available,459
+AMB-0640,ambulance,available,327
+PAT-0641,patrol car,en route,147
+FIR-0642,fire engine,available,37
+AMB-0643,ambulance,available,2
+FIR-0644,fire engine,en route,436
+AMB-0645,ambulance,available,479
+FIR-0646,fire engine,available,406
+FIR-0647,fire engine,available,233
+PAT-0648,patrol car,en route,270
+AMB-0649,ambulance,available,199
+PAT-0650,patrol car,available,263
+AMB-0651,ambulance,available,358
+FIR-0652,fire engine,available,33
+FIR-0653,fire engine,available,313
+AMB-0654,ambulance,available,315
+AMB-0655,ambulance,available,40
+AMB-0656,ambulance,available,341
+PAT-0657,patrol car,en route,455
+AMB-0658,ambulance,en route,242
+PAT-0659,patrol car,on scene,2
+PAT-0660,patrol car,en route,100
+FIR-0661,fire engine,available,286
+FIR-0662,fire engine,on scene,107
+AMB-0663,ambulance,available,138
+AMB-0664,ambulance,available,487
+FIR-0665,fire engine,on scene,231
+AMB-0666,ambulance,on scene,405
+PAT-0667,patrol car,available,25
+FIR-0668,fire engine,available,149
+PAT-0669,patrol car,en route,248
+PAT-0670,patrol car,available,382
+AMB-0671,ambulance,out of service,368
+AMB-0672,ambulance,en route,283
+FIR-0673,fire engine,available,395
+FIR-0674,fire engine,en route,364
+AMB-0675,ambulance,available,43
+AMB-0676,ambulance,out of service,449
+FIR-0677,fire engine,available,116
+FIR-0678,fire engine,en route,467
+AMB-0679,ambulance,on scene,274
+PAT-0680,patrol car,on scene,452
+FIR-0681,fire engine,available,61
+PAT-0682,patrol car,on scene,214
+AMB-0683,ambulance,available,457
+AMB-0684,ambulance,en route,41
+AMB-0685,ambulance,en route,163
+FIR-0686,fire engine,en route,323
+AMB-0687,ambulance,available,227
+PAT-0688,patrol car,en route,22
+PAT-0689,patrol car,on scene,322
+FIR-0690,fire engine,en route,253
+PAT-0691,patrol car,available,342
+PAT-0692,patrol car,available,420
+FIR-0693,fire engine,available,175
+PAT-0694,patrol car,available,250
+PAT-0695,patrol car,available,387
+AMB-0696,ambulance,available,357
+PAT-0697,patrol car,available,175
+FIR-0698,fire engine,available,439
+AMB-0699,ambulance,available,471
+AMB-0700,ambulance,available,222
+PAT-0701,patrol car,available,212
+PAT-0702,patrol car,on scene,461
+AMB-0703,ambulance,en route,121
+PAT-0704,patrol car,en route,166
+FIR-0705,fire engine,available,83
+PAT-0706,patrol car,available,152
+AMB-0707,ambulance,available,29
+FIR-0708,fire engine,available,108
+FIR-0709,fire engine,en route,414
+PAT-0710,patrol car,available,354
+FIR-0711,fire engine,on scene,31
+FIR-0712,fire engine,available,304
+AMB-0713,ambulance,available,219
+AMB-0714,ambulance,available,432
+FIR-0715,fire engine,available,54
+AMB-0716,ambulance,available,114
+FIR-0717,fire engine,en route,416
+PAT-0718,patrol car,available,286
+PAT-0719,patrol car,en route,379
+AMB-0720,ambulance,available,319
+AMB-0721,ambulance,available,338
+AMB-0722,ambulance,en route,285
+AMB-0723,ambulance,available,483
+FIR-0724,fire engine,on scene,180
+FIR-0725,fire engine,en route,463
+AMB-0726,ambulance,on scene,489
+PAT-0727,patrol car,out of service,186
+PAT-0728,patrol car,available,162
+FIR-0729,fire engine,available,122
+FIR-0730,fire engine,en route,229
+AMB-0731,ambulance,available,103
+AMB-0732,ambulance,available,197
+FIR-0733,fire engine,available,29
+PAT-0734,patrol car,available,344
+FIR-0735,fire engine,available,286
+FIR-0736,fire engine,available,29
+FIR-0737,fire engine,on scene,392
+AMB-0738,ambulance,available,39
+FIR-0739,fire engine,en route,313
+PAT-0740,patrol car,available,54
+AMB-0741,ambulance,out of service,483
+FIR-0742,fire engine,available,456
+AMB-0743,ambulance,available,264
+FIR-0744,fire engine,available,324
+AMB-0745,ambulance,available,88
+AMB-0746,ambulance,available,242
+PAT-0747,patrol car,en route,79
+AMB-0748,ambulance,available,255
+PAT-0749,patrol car,available,330
+PAT-0750,patrol car,en route,244
+AMB-0751,ambulance,available,238
+FIR-0752,fire engine,on scene,448
+AMB-0753,ambulance,en route,1
+PAT-0754,patrol car,en route,93
+AMB-0755,ambulance,available,408
+FIR-0756,fire engine,out of service,402
+AMB-0757,ambulance,available,294
+PAT-0758,patrol car,out of service,314
+PAT-0759,patrol car,available,155
+FIR-0760,fire engine,en route,86
+FIR-0761,fire engine,available,466
+AMB-0762,ambulance,available,403
+FIR-0763,fire engine,available,368
+AMB-0764,ambulance,on scene,65
+PAT-0765,patrol car,on scene,480
+AMB-0766,ambulance,available,301
+FIR-0767,fire engine,available,33
+AMB-0768,ambulance,available,120
+PAT-0769,patrol car,en route,468
+PAT-0770,patrol car,available,266
+FIR-0771,fire engine,available,178
+FIR-0772,fire engine,en route,434
+FIR-0773,fire engine,available,15
+FIR-0774,fire engine,available,295
+PAT-0775,patrol car,on scene,1
+FIR-0776,fire engine,on scene,72
+PAT-0777,patrol car,available,35
+AMB-0778,ambulance,available,326
+AMB-0779,ambulance,available,43
+AMB-0780,ambulance,available,37
+FIR-0781,fire engine,on scene,390
+PAT-0782,patrol car,on scene,458
+FIR-0783,fire engine,available,74
+FIR-0784,fire engine,on scene,267
+AMB-0785,ambulance,available,71
+FIR-0786,fire engine,en route,12
+PAT-0787,patrol car,available,201
+AMB-0788,ambulance,en route,390
+FIR-0789,fire engine,available,192
+FIR-0790,fire engine,available,27
+AMB-0791,ambulance,out of service,391
+FIR-0792,fire engine,en route,161
+AMB-0793,ambulance,out of service,375
+AMB-0794,ambulance,en route,209
+PAT-0795,patrol car,on scene,487
+FIR-0796,fire engine,en route,393
+FIR-0797,fire engine,available,60
+PAT-0798,patrol car,available,101
+FIR-0799,fire engine,available,387
+AMB-0800,ambulance,en route,122
+AMB-0801,ambulance,available,488
+FIR-0802,fire engine,available,266
+AMB-0803,ambulance,available,395
+AMB-0804,ambulance,available,442
+FIR-0805,fire engine,available,314
+FIR-0806,fire engine,available,240
+PAT-0807,patrol car,available,238
+PAT-0808,patrol car,available,242
+FIR-0809,fire engine,en route,180
+FIR-0810,fire engine,available,65
+AMB-0811,ambulance,available,94
+FIR-0812,fire engine,on scene,284
+PAT-0813,patrol car,on scene,223
+PAT-0814,patrol car,available,286
+PAT-0815,patrol car,en route,233
+FIR-0816,fire engine,on scene,229
+PAT-0817,patrol car,available,37
+PAT-0818,patrol car,available,348
+AMB-0819,ambulance,en route,224
+PAT-0820,patrol car,available,320
+PAT-0821,patrol car,en route,413
+FIR-0822,fire engine,available,153
+AMB-0823,ambulance,en route,225
+PAT-0824,patrol car,en route,212
+FIR-0825,fire engine,on scene,348
+FIR-0826,fire engine,on scene,25
+AMB-0827,ambulance,available,307
+PAT-0828,patrol car,available,201
+AMB-0829,ambulance,available,204
+AMB-0830,ambulance,available,313
+AMB-0831,ambulance,en route,160
+PAT-0832,patrol car,available,371
+PAT-0833,patrol car,on scene,40
+FIR-0834,fire engine,available,417
+FIR-0835,fire engine,available,27
+AMB-0836,ambulance,on scene,58
+PAT-0837,patrol car,en route,298
+AMB-0838,ambulance,on scene,271
+PAT-0839,patrol car,available,234
+FIR-0840,fire engine,available,438
+PAT-0841,patrol car,en route,491
+PAT-0842,patrol car,available,316
+PAT-0843,patrol car,available,123
+AMB-0844,ambulance,available,454
+AMB-0845,ambulance,available,410
+AMB-0846,ambulance,on scene,128
+AMB-0847,ambulance,en route,476
+AMB-0848,ambulance,available,215
+AMB-0849,ambulance,en route,390
+PAT-0850,patrol car,available,492
+FIR-0851,fire engine,available,10
+FIR-0852,fire engine,on scene,353
+PAT-0853,patrol car,available,395
+FIR-0854,fire engine,available,405
+FIR-0855,fire engine,available,286
+PAT-0856,patrol car,on scene,464
+AMB-0857,ambulance,available,352
+FIR-0858,fire engine,available,238
+PAT-0859,patrol car,available,450
+FIR-0860,fire engine,out of service,369
+PAT-0861,patrol car,available,152
+AMB-0862,ambulance,on scene,257
+FIR-0863,fire engine,available,146
+PAT-0864,patrol car,out of service,289
+FIR-0865,fire engine,available,94
+AMB-0866,ambulance,on scene,296
+FIR-0867,fire engine,available,208
+PAT-0868,patrol car,available,185
+PAT-0869,patrol car,en route,78
+FIR-0870,fire engine,en route,212
+FIR-0871,fire engine,available,475
+PAT-0872,patrol car,available,305
+AMB-0873,ambulance,on scene,493
+AMB-0874,ambulance,available,435
+PAT-0875,patrol car,available,99
+FIR-0876,fire engine,en route,237
+PAT-0877,patrol car,available,409
+PAT-0878,patrol car,available,404
+PAT-0879,patrol car,available,435
+PAT-0880,patrol car,available,462
+PAT-0881,patrol car,on scene,18
+PAT-0882,patrol car,available,423
+FIR-0883,fire engine,en route,120
+AMB-0884,ambulance,available,210
+FIR-0885,fire engine,on scene,29
+AMB-0886,ambulance,en route,352
+PAT-0887,patrol car,available,41
+PAT-0888,patrol car,available,391
+PAT-0889,patrol car,available,358
+FIR-0890,fire engine,available,292
+PAT-0891,patrol car,out of service,113
+AMB-0892,ambulance,out of service,246
+FIR-0893,fire engine,en route,104
+FIR-0894,fire engine,available,422
+PAT-0895,patrol car,en route,78
+FIR-0896,fire engine,on scene,448
+AMB-0897,ambulance,en route,19
+PAT-0898,patrol car,on scene,165
+PAT-0899,patrol car,available,43
+FIR-0900,fire engine,en route,96
+AMB-0901,ambulance,en route,95
+PAT-0902,patrol car,on scene,260
+FIR-0903,fire engine,available,6
+AMB-0904,ambulance,on scene,286
+FIR-0905,fire engine,available,140
+PAT-0906,patrol car,available,130
+AMB-0907,ambulance,en route,393
+PAT-0908,patrol car,available,172
+PAT-0909,patrol car,available,292
+AMB-0910,ambulance,en route,57
+AMB-0911,ambulance,en route,400
+FIR-0912,fire engine,available,324
+FIR-0913,fire engine,en route,237
+AMB-0914,ambulance,available,8
+PAT-0915,patrol car,out of service,419
+FIR-0916,fire engine,en route,308
+FIR-0917,fire engine,available,454
+FIR-0918,fire engine,on scene,41
+AMB-0919,ambulance,en route,425
+PAT-0920,patrol car,en route,173
+PAT-0921,patrol car,en route,142
+PAT-0922,patrol car,en route,204
+PAT-0923,patrol car,available,479
+FIR-0924,fire engine,available,18
+AMB-0925,ambulance,en route,434
+PAT-0926,patrol car,available,106
+AMB-0927,ambulance,on scene,11
+PAT-0928,patrol car,available,210
+PAT-0929,patrol car,available,4
+PAT-0930,patrol car,available,233
+FIR-0931,fire engine,en route,394
+FIR-0932,fire engine,available,279
+AMB-0933,ambulance,available,296
+AMB-0934,ambulance,available,94
+FIR-0935,fire engine,en route,141
+FIR-0936,fire engine,en route,33
+FIR-0937,fire engine,en route,165
+PAT-0938,patrol car,available,245
+FIR-0939,fire engine,available,400
+PAT-0940,patrol car,en route,60
+FIR-0941,fire engine,en route,330
+AMB-0942,ambulance,en route,317
+FIR-0943,fire engine,available,333
+FIR-0944,fire engine,available,135
+PAT-0945,patrol car,en route,164
+PAT-0946,patrol car,en route,287
+FIR-0947,fire engine,available,479
+AMB-0948,ambulance,available,10
+AMB-0949,ambulance,on scene,389
+PAT-0950,patrol car,available,90
+PAT-0951,patrol car,available,35
+AMB-0952,ambulance,on scene,191
+PAT-0953,patrol car,available,468
+PAT-0954,patrol car,available,348
+PAT-0955,patrol car,available,204
+PAT-0956,patrol car,en route,10
+FIR-0957,fire engine,on scene,94
+FIR-0958,fire engine,available,35
+FIR-0959,fire engine,en route,450
+FIR-0960,fire engine,available,463
+PAT-0961,patrol car,available,148
+PAT-0962,patrol car,on scene,93
+PAT-0963,patrol car,available,41
+FIR-0964,fire engine,on scene,41
+AMB-0965,ambulance,available,268
+AMB-0966,ambulance,on scene,184
+FIR-0967,fire engine,available,181
+PAT-0968,patrol car,available,69
+FIR-0969,fire engine,on scene,4
+PAT-0970,patrol car,en route,0
+AMB-0971,ambulance,available,157
+FIR-0972,fire engine,en route,73
+AMB-0973,ambulance,en route,312
+FIR-0974,fire engine,available,94
+FIR-0975,fire engine,available,467
+AMB-0976,ambulance,available,353
+FIR-0977,fire engine,available,448
+FIR-0978,fire engine,out of service,484
+AMB-0979,ambulance,on scene,149
+PAT-0980,patrol car,available,90
+PAT-0981,patrol car,available,298
+FIR-0982,fire engine,available,11
+PAT-0983,patrol car,available,111
+AMB-0984,ambulance,available,177
+AMB-0985,ambulance,available,321
+PAT-0986,patrol car,available,462
+FIR-0987,fire engine,available,466
+FIR-0988,fire engine,out of service,153
+PAT-0989,patrol car,en route,78
+FIR-0990,fire engine,en route,464
+PAT-0991,patrol car,on scene,418
+PAT-0992,patrol car,on scene,296
+FIR-0993,fire engine,en route,382
+AMB-0994,ambulance,en route,181
+FIR-0995,fire engine,on scene,227
+FIR-0996,fire engine,available,412
+FIR-0997,fire engine,available,122
+PAT-0998,patrol car,on scene,86
+AMB-0999,ambulance,available,93
+PAT-1000,patrol car,on scene,12
+AMB-1001,ambulance,on scene,177
+AMB-1002,ambulance,out of service,436
+FIR-1003,fire engine,en route,230
+AMB-1004,ambulance,en route,459
+FIR-1005,fire engine,en route,383
+FIR-1006,fire engine,available,37
+FIR-1007,fire engine,available,132
+FIR-1008,fire engine,on scene,391
+PAT-1009,patrol car,available,492
+PAT-1010,patrol car,en route,427
+FIR-1011,fire engine,out of service,381
+FIR-1012,fire engine,available,271
+FIR-1013,fire engine,en route,75
+AMB-1014,ambulance,available,12
+FIR-1015,fire engine,available,479
+FIR-1016,fire engine,available,106
+AMB-1017,ambulance,available,57
+PAT-1018,patrol car,on scene,273
+AMB-1019,ambulance,en route,406
+PAT-1020,patrol car,available,102
+AMB-1021,ambulance,available,343
+AMB-1022,ambulance,available,370
+FIR-1023,fire engine,available,119
+FIR-1024,fire engine,en route,277
+AMB-1025,ambulance,on scene,103
+FIR-1026,fire engine,en route,478
+AMB-1027,ambulance,available,67
+FIR-1028,fire engine,available,428
+AMB-1029,ambulance,on scene,456
+FIR-1030,fire engine,available,26
+PAT-1031,patrol car,available,25
+FIR-1032,fire engine,out of service,303
+AMB-1033,ambulance,available,157
+FIR-1034,fire engine,en route,298
+AMB-1035,ambulance,available,436
+FIR-1036,fire engine,en route,439
+FIR-1037,fire engine,on scene,116
+AMB-1038,ambulance,en route,454
+AMB-1039,ambulance,available,450
+AMB-1040,ambulance,en route,272
+AMB-1041,ambulance,available,276
+PAT-1042,patrol car,available,185
+PAT-1043,patrol car,available,51
+PAT-1044,patrol car,en route,260
+AMB-1045,ambulance,en route,183
+FIR-1046,fire engine,on scene,134
+AMB-1047,ambulance,en route,397
+AMB-1048,ambulance,on scene,126
+AMB-1049,ambulance,on scene,487
+PAT-1050,patrol car,available,461
+FIR-1051,fire engine,on scene,339
+AMB-1052,ambulance,available,255
+FIR-1053,fire engine,available,97
+FIR-1054,fire engine,available,279
+PAT-1055,patrol car,available,237
+AMB-1056,ambulance,available,392
+FIR-1057,fire engine,available,472
+FIR-1058,fire engine,en route,490
+PAT-1059,patrol car,available,288
+AMB-1060,ambulance,available,418
+PAT-1061,patrol car,available,230
+PAT-1062,patrol car,available,422
+FIR-1063,fire engine,available,324
+FIR-1064,fire engine,available,467
+PAT-1065,patrol car,available,445
+PAT-1066,patrol car,on scene,355
+AMB-1067,ambulance,available,475
+AMB-1068,ambulance,on scene,217
+AMB-1069,ambulance,available,430
+PAT-1070,patrol car,available,118
+PAT-1071,patrol car,available,60
+PAT-1072,patrol car,en route,70
+PAT-1073,patrol car,on scene,436
+FIR-1074,fire engine,en route,111
+AMB-1075,ambulance,en route,479
+AMB-1076,ambulance,available,233
+PAT-1077,patrol car,en route,0
+PAT-1078,patrol car,available,69
+AMB-1079,ambulance,available,444
+PAT-1080,patrol car,on scene,251
+FIR-1081,fire engine,en route,39
+PAT-1082,patrol car,available,281
+FIR-1083,fire engine,available,169
+AMB-1084,ambulance,available,287
+AMB-1085,ambulance,available,406
+PAT-1086,patrol car,available,449
+FIR-1087,fire engine,available,211
+AMB-1088,ambulance,on scene,209
+PAT-1089,patrol car,en route,150
+AMB-1090,ambulance,on scene,396
+FIR-1091,fire engine,available,93
+AMB-1092,ambulance,available,354
+AMB-1093,ambulance,available,347
+FIR-1094,fire engine,on scene,383
+AMB-1095,ambulance,available,48
+FIR-1096,fire engine,available,247
+PAT-1097,patrol car,en route,208
+FIR-1098,fire engine,available,217
+PAT-1099,patrol car,available,354
+AMB-1100,ambulance,available,468
+FIR-1101,fire engine,available,442
+PAT-1102,patrol car,available,184
+FIR-1103,fire engine,en route,116
+PAT-1104,patrol car,available,47
+AMB-1105,ambulance,en route,103
+AMB-1106,ambulance,available,21
+AMB-1107,ambulance,available,98
+FIR-1108,fire engine,en route,271
+AMB-1109,ambulance,available,244
+AMB-1110,ambulance,en route,42
+PAT-1111,patrol car,en route,197
+PAT-1112,patrol car,available,5
+PAT-1113,patrol car,available,48
+AMB-1114,ambulance,en route,419
+PAT-1115,patrol car,available,393
+AMB-1116,ambulance,available,343
+PAT-1117,patrol car,available,219
+PAT-1118,patrol car,available,330
+PAT-1119,patrol car,available,464
+FIR-1120,fire engine,en route,342
+AMB-1121,ambulance,en route,492
+PAT-1122,patrol car,available,55
+PAT-1123,patrol car,available,84
+AMB-1124,ambulance,out of service,271
+AMB-1125,ambulance,en route,366
+AMB-1126,ambulance,available,423
+PAT-1127,patrol car,available,395
+AMB-1128,ambulance,available,114
+PAT-1129,patrol car,available,74
+PAT-1130,patrol car,en route,25
+AMB-1131,ambulance,out of service,1
+AMB-1132,ambulance,out of service,91
+PAT-1133,patrol car,available,105
+AMB-1134,ambulance,available,190
+PAT-1135,patrol car,on scene,62
+FIR-1136,fire engine,en route,55
+PAT-1137,patrol car,out of service,328
+AMB-1138,ambulance,available,359
+AMB-1139,ambulance,available,208
+AMB-1140,ambulance,available,126
+FIR-1141,fire engine,available,98
+AMB-1142,ambulance,available,389
+AMB-1143,ambulance,available,441
+AMB-1144,ambulance,available,78
+PAT-1145,patrol car,available,447
+PAT-1146,patrol car,on scene,280
+AMB-1147,ambulance,on scene,133
+FIR-1148,fire engine,en route,400
+AMB-1149,ambulance,available,137
+AMB-1150,ambulance,available,166
+AMB-1151,ambulance,en route,415
+FIR-1152,fire engine,available,195
+FIR-1153,fire engine,available,78
+PAT-1154,patrol car,en route,109
+AMB-1155,ambulance,on scene,91
+AMB-1156,ambulance,available,434
+FIR-1157,fire engine,available,63
+FIR-1158,fire engine,available,89
+AMB-1159,ambulance,available,95
+AMB-1160,ambulance,available,310
+FIR-1161,fire engine,en route,485
+FIR-1162,fire engine,available,373
+AMB-1163,ambulance,available,69
+FIR-1164,fire engine,en route,361
+FIR-1165,fire engine,available,201
+FIR-1166,fire engine,available,359
+FIR-1167,fire engine,on scene,474
+FIR-1168,fire engine,available,143
+FIR-1169,fire engine,on scene,18
+FIR-1170,fire engine,en route,1
+PAT-1171,patrol car,en route,181
+AMB-1172,ambulance,en route,318
+PAT-1173,patrol car,available,360
+AMB-1174,ambulance,en route,170
+FIR-1175,fire engine,available,329
+FIR-1176,fire engine,en route,149
+AMB-1177,ambulance,en route,28
+PAT-1178,patrol car,available,260
+PAT-1179,patrol car,available,130
+AMB-1180,ambulance,on scene,260
+AMB-1181,ambulance,on scene,194
+AMB-1182,ambulance,available,36
+PAT-1183,patrol car,available,303
+AMB-1184,ambulance,available,485
+AMB-1185,ambulance,en route,477
+FIR-1186,fire engine,out of service,115
+PAT-1187,patrol car,on scene,213
+PAT-1188,patrol car,available,277
+FIR-1189,fire engine,available,405
+PAT-1190,patrol car,available,28
+FIR-1191,fire engine,on scene,113
+AMB-1192,ambulance,available,251
+FIR-1193,fire engine,out of service,353
+FIR-1194,fire engine,available,49
+AMB-1195,ambulance,available,121
+FIR-1196,fire engine,available,307
+PAT-1197,patrol car,available,358
+FIR-1198,fire engine,en route,206
+PAT-1199,patrol car,available,146
+FIR-1200,fire engine,on scene,258
+FIR-1201,fire engine,en route,366
+FIR-1202,fire engine,available,109
+FIR-1203,fire engine,available,339
+FIR-1204,fire engine,available,134
+AMB-1205,ambulance,available,464
+FIR-1206,fire engine,on scene,243
+PAT-1207,patrol car,on scene,495
+PAT-1208,patrol car,on scene,295
+FIR-1209,fire engine,available,388
+PAT-1210,patrol car,available,86
+AMB-1211,ambulance,available,26
+FIR-1212,fire engine,available,353
+AMB-1213,ambulance,available,155
+AMB-1214,ambulance,en route,331
+FIR-1215,fire engine,available,388
+AMB-1216,ambulance,en route,102
+AMB-1217,ambulance,available,82
+AMB-1218,ambulance,en route,137
+FIR-1219,fire engine,available,354
+AMB-1220,ambulance,available,90
+AMB-1221,ambulance,en route,294
+AMB-1222,ambulance,available,25
+FIR-1223,fire engine,available,494
+FIR-1224,fire engine,en route,468
+PAT-1225,patrol car,en route,410
+PAT-1226,patrol car,on scene,23
+FIR-1227,fire engine,available,322
+PAT-1228,patrol car,available,204
+FIR-1229,fire engine,on scene,101
+PAT-1230,patrol car,available,4
+PAT-1231,patrol car,en route,396
+FIR-1232,fire engine,available,473
+FIR-1233,fire engine,available,135
+PAT-1234,patrol car,available,29
+PAT-1235,patrol car,available,199
+AMB-1236,ambulance,available,140
+PAT-1237,patrol car,en route,195
+PAT-1238,patrol car,available,210
+PAT-1239,patrol car,available,150
+FIR-1240,fire engine,available,122
+PAT-1241,patrol car,available,101
+FIR-1242,fire engine,available,190
+PAT-1243,patrol car,available,410
+AMB-1244,ambulance,available,1
+PAT-1245,patrol car,en route,327
+PAT-1246,patrol car,en route,214
+PAT-1247,patrol car,available,120
+FIR-1248,fire engine,available,107
+AMB-1249,ambulance,available,441
+PAT-1250,patrol car,en route,51
+AMB-1251,ambulance,available,302
+PAT-1252,patrol car,available,204
+PAT-1253,patrol car,en route,56
+PAT-1254,patrol car,en route,114
+AMB-1255,ambulance,available,191
+AMB-1256,ambulance,en route,35
+PAT-1257,patrol car,available,469
+PAT-1258,patrol car,out of service,283
+PAT-1259,patrol car,available,429
+AMB-1260,ambulance,available,182
+FIR-1261,fire engine,available,150
+PAT-1262,patrol car,on scene,453
+AMB-1263,ambulance,available,165
+PAT-1264,patrol car,en route,281
+FIR-1265,fire engine,available,252
+AMB-1266,ambulance,available,338
+PAT-1267,patrol car,available,16
+AMB-1268,ambulance,available,281
+AMB-1269,ambulance,available,422
+FIR-1270,fire engine,available,437
+FIR-1271,fire engine,available,322
+PAT-1272,patrol car,on scene,140
+AMB-1273,ambulance,available,366
+AMB-1274,ambulance,out of service,53
+PAT-1275,patrol car,on scene,29
+AMB-1276,ambulance,en route,313
+PAT-1277,patrol car,on scene,192
+PAT-1278,patrol car,available,149
+AMB-1279,ambulance,available,3
+FIR-1280,fire engine,en route,327
+PAT-1281,patrol car,on scene,405
+PAT-1282,patrol car,en route,418
+AMB-1283,ambulance,available,150
+PAT-1284,patrol car,available,213
+AMB-1285,ambulance,available,483
+PAT-1286,patrol car,en route,138
+AMB-1287,ambulance,available,45
+AMB-1288,ambulance,available,258
+FIR-1289,fire engine,available,349
+AMB-1290,ambulance,on scene,494
+AMB-1291,ambulance,available,338
+PAT-1292,patrol car,en route,34
+FIR-1293,fire engine,available,349
+PAT-1294,patrol car,available,252
+PAT-1295,patrol car,en route,203
+PAT-1296,patrol car,available,313
+FIR-1297,fire engine,available,437
+AMB-1298,ambulance,en route,108
+FIR-1299,fire engine,available,31
+PAT-1300,patrol car,en route,364
+AMB-1301,ambulance,on scene,75
+FIR-1302,fire engine,on scene,200
+AMB-1303,ambulance,out of service,269
+AMB-1304,ambulance,out of service,316
+AMB-1305,ambulance,available,45
+FIR-1306,fire engine,available,479
+FIR-1307,fire engine,available,108
+AMB-1308,ambulance,en route,157
+AMB-1309,ambulance,en route,345
+FIR-1310,fire engine,out of service,422
+PAT-1311,patrol car,on scene,394
+AMB-1312,ambulance,available,271
+PAT-1313,patrol car,on scene,272
+AMB-1314,ambulance,available,216
+AMB-1315,ambulance,available,78
+FIR-1316,fire engine,available,223
+AMB-1317,ambulance,available,74
+FIR-1318,fire engine,en route,372
+AMB-1319,ambulance,available,475
+PAT-1320,patrol car,out of service,288
+AMB-1321,ambulance,en route,478
+FIR-1322,fire engine,available,295
+AMB-1323,ambulance,available,147
+AMB-1324,ambulance,available,293
+AMB-1325,ambulance,out of service,12
+AMB-1326,ambulance,available,364
+AMB-1327,ambulance,available,331
+AMB-1328,ambulance,out of service,173
+AMB-1329,ambulance,en route,212
+AMB-1330,ambulance,on scene,295
+FIR-1331,fire engine,available,72
+PAT-1332,patrol car,on scene,253
+AMB-1333,ambulance,on scene,293
+FIR-1334,fire engine,en route,236
+AMB-1335,ambulance,en route,149
+PAT-1336,patrol car,available,486
+AMB-1337,ambulance,on scene,137
+PAT-1338,patrol car,on scene,427
+FIR-1339,fire engine,en route,346
+PAT-1340,patrol car,on scene,323
+FIR-1341,fire engine,available,273
+FIR-1342,fire engine,available,100
+FIR-1343,fire engine,en route,111
+FIR-1344,fire engine,available,350
+AMB-1345,ambulance,en route,68
+AMB-1346,ambulance,available,455
+FIR-1347,fire engine,available,196
+FIR-1348,fire engine,en route,197
+PAT-1349,patrol car,available,291
+PAT-1350,patrol car,available,253
+FIR-1351,fire engine,on scene,188
+AMB-1352,ambulance,available,14
+AMB-1353,ambulance,available,67
+AMB-1354,ambulance,en route,434
+PAT-1355,patrol car,on scene,210
+FIR-1356,fire engine,available,203
+AMB-1357,ambulance,available,24
+PAT-1358,patrol car,out of service,399
+PAT-1359,patrol car,available,230
+AMB-1360,ambulance,available,471
+FIR-1361,fire engine,available,33
+PAT-1362,patrol car,out of service,48
+AMB-1363,ambulance,on scene,83
+AMB-1364,ambulance,available,366
+AMB-1365,ambulance,available,481
+FIR-1366,fire engine,on scene,436
+FIR-1367,fire engine,available,297
+AMB-1368,ambulance,available,44
+FIR-1369,fire engine,on scene,363
+AMB-1370,ambulance,on scene,265
+AMB-1371,ambulance,on scene,248
+FIR-1372,fire engine,available,193
+FIR-1373,fire engine,en route,220
+AMB-1374,ambulance,available,342
+PAT-1375,patrol car,en route,372
+FIR-1376,fire engine,available,398
+PAT-1377,patrol car,available,172
+PAT-1378,patrol car,available,392
+FIR-1379,fire engine,available,177
+AMB-1380,ambulance,available,362
+FIR-1381,fire engine,on scene,4
+PAT-1382,patrol car,available,87
+PAT-1383,patrol car,en route,155
+AMB-1384,ambulance,on scene,437
+PAT-1385,patrol car,available,20
+FIR-1386,fire engine,available,291
+AMB-1387,ambulance,out of service,168
+FIR-1388,fire engine,available,313
+AMB-1389,ambulance,available,386
+FIR-1390,fire engine,en route,209
+PAT-1391,patrol car,on scene,142
+FIR-1392,fire engine,available,106
+AMB-1393,ambulance,out of service,226
+FIR-1394,fire engine,available,35
+AMB-1395,ambulance,en route,301
+AMB-1396,ambulance,on scene,335
+FIR-1397,fire engine,on scene,406
+PAT-1398,patrol car,available,277
+PAT-1399,patrol car,available,113
+FIR-1400,fire engine,on scene,139
+FIR-1401,fire engine,on scene,133
+FIR-1402,fire engine,available,454
+FIR-1403,fire engine,available,164
+FIR-1404,fire engine,available,481
+AMB-1405,ambulance,en route,334
+FIR-1406,fire engine,available,312
+FIR-1407,fire engine,out of service,101
+FIR-1408,fire engine,en route,203
+PAT-1409,patrol car,available,80
+AMB-1410,ambulance,out of service,473
+PAT-1411,patrol car,available,440
+PAT-1412,patrol car,on scene,196
+FIR-1413,fire engine,available,133
+AMB-1414,ambulance,en route,471
+FIR-1415,fire engine,available,36
+PAT-1416,patrol car,on scene,498
+FIR-1417,fire engine,available,222
+AMB-1418,ambulance,on scene,383
+AMB-1419,ambulance,out of service,218
+AMB-1420,ambulance,available,123
+PAT-1421,patrol car,en route,409
+PAT-1422,patrol car,en route,96
+FIR-1423,fire engine,en route,256
+PAT-1424,patrol car,available,233
+FIR-1425,fire engine,en route,64
+PAT-1426,patrol car,en route,308
+AMB-1427,ambulance,out of service,294
+FIR-1428,fire engine,available,324
+AMB-1429,ambulance,available,224
+PAT-1430,patrol car,available,404
+FIR-1431,fire engine,available,181
+AMB-1432,ambulance,available,142
+FIR-1433,fire engine,on scene,497
+FIR-1434,fire engine,out of service,131
+AMB-1435,ambulance,on scene,297
+FIR-1436,fire engine,on scene,42
+PAT-1437,patrol car,on scene,196
+PAT-1438,patrol car,available,324
+PAT-1439,patrol car,available,465
+AMB-1440,ambulance,available,38
+PAT-1441,patrol car,available,483
+PAT-1442,patrol car,on scene,9
+AMB-1443,ambulance,en route,271
+AMB-1444,ambulance,available,456
+FIR-1445,fire engine,en route,21
+FIR-1446,fire engine,available,266
+PAT-1447,patrol car,available,276
+AMB-1448,ambulance,en route,182
+FIR-1449,fire engine,available,222
+PAT-1450,patrol car,available,120
+FIR-1451,fire engine,en route,312
+FIR-1452,fire engine,available,432
+AMB-1453,ambulance,en route,41
+FIR-1454,fire engine,available,69
+AMB-1455,ambulance,en route,352
+AMB-1456,ambulance,available,346
+PAT-1457,patrol car,available,465
+AMB-1458,ambulance,available,152
+FIR-1459,fire engine,available,61
+FIR-1460,fire engine,on scene,457
+FIR-1461,fire engine,available,158
+FIR-1462,fire engine,en route,143
+FIR-1463,fire engine,available,202
+AMB-1464,ambulance,available,62
+PAT-1465,patrol car,on scene,52
+FIR-1466,fire engine,available,299
+PAT-1467,patrol car,available,137
+FIR-1468,fire engine,available,14
+PAT-1469,patrol car,on scene,409
+AMB-1470,ambulance,out of service,376
+FIR-1471,fire engine,available,479
+AMB-1472,ambulance,available,3
+PAT-1473,patrol car,on scene,409
+FIR-1474,fire engine,available,320
+FIR-1475,fire engine,available,384
+PAT-1476,patrol car,on scene,342
+FIR-1477,fire engine,available,455
+PAT-1478,patrol car,available,61
+FIR-1479,fire engine,on scene,409
+PAT-1480,patrol car,available,145
+AMB-1481,ambulance,en route,388
+AMB-1482,ambulance,available,395
+PAT-1483,patrol car,available,137
+FIR-1484,fire engine,available,46
+AMB-1485,ambulance,on scene,359
+FIR-1486,fire engine,en route,318
+PAT-1487,patrol car,available,133
+FIR-1488,fire engine,available,284
+PAT-1489,patrol car,available,267
+PAT-1490,patrol car,out of service,34
+PAT-1491,patrol car,on scene,316
+FIR-1492,fire engine,on scene,8
+AMB-1493,ambulance,on scene,261
+AMB-1494,ambulance,available,66
+PAT-1495,patrol car,en route,330
+FIR-1496,fire engine,available,480
+FIR-1497,fire engine,en route,257
+PAT-1498,patrol car,on scene,244
+FIR-1499,fire engine,en route,285
+FIR-1500,fire engine,available,218
+AMB-1501,ambulance,available,403
+AMB-1502,ambulance,on scene,131
+AMB-1503,ambulance,available,345
+FIR-1504,fire engine,available,470
+AMB-1505,ambulance,en route,69
+AMB-1506,ambulance,available,63
+FIR-1507,fire engine,available,322
+FIR-1508,fire engine,available,426
+PAT-1509,patrol car,available,451
+AMB-1510,ambulance,available,1
+PAT-1511,patrol car,en route,95
+PAT-1512,patrol car,available,400
+AMB-1513,ambulance,available,227
+FIR-1514,fire engine,available,465
+AMB-1515,ambulance,on scene,81
+FIR-1516,fire engine,on scene,486
+FIR-1517,fire engine,on scene,346
+PAT-1518,patrol car,available,169
+FIR-1519,fire engine,available,467
+AMB-1520,ambulance,available,241
+AMB-1521,ambulance,available,447
+AMB-1522,ambulance,on scene,198
+FIR-1523,fire engine,en route,127
+FIR-1524,fire engine,en route,496
+AMB-1525,ambulance,en route,460
+FIR-1526,fire engine,available,174
+FIR-1527,fire engine,available,227
+PAT-1528,patrol car,en route,17
+AMB-1529,ambulance,available,384
+PAT-1530,patrol car,en route,474
+AMB-1531,ambulance,available,433
+FIR-1532,fire engine,available,153
+AMB-1533,ambulance,available,248
+AMB-1534,ambulance,available,364
+FIR-1535,fire engine,available,368
+FIR-1536,fire engine,on scene,42
+FIR-1537,fire engine,on scene,139
+PAT-1538,patrol car,available,221
+AMB-1539,ambulance,available,423
+PAT-1540,patrol car,en route,427
+PAT-1541,patrol car,available,333
+PAT-1542,patrol car,on scene,121
+AMB-1543,ambulance,available,426
+FIR-1544,fire engine,available,190
+FIR-1545,fire engine,available,99
+AMB-1546,ambulance,available,414
+FIR-1547,fire engine,available,71
+AMB-1548,ambulance,available,183
+FIR-1549,fire engine,available,471
+AMB-1550,ambulance,out of service,237
+AMB-1551,ambulance,on scene,270
+PAT-1552,patrol car,on scene,294
+AMB-1553,ambulance,on scene,194
+PAT-1554,patrol car,available,331
+FIR-1555,fire engine,available,14
+FIR-1556,fire engine,available,482
+PAT-1557,patrol car,on scene,8
+PAT-1558,patrol car,available,339
+PAT-1559,patrol car,available,186
+PAT-1560,patrol car,available,305
+FIR-1561,fire engine,on scene,281
+FIR-1562,fire engine,available,411
+AMB-1563,ambulance,on scene,64
+PAT-1564,patrol car,en route,453
+PAT-1565,patrol car,en route,131
+FIR-1566,fire engine,available,149
+AMB-1567,ambulance,available,135
+PAT-1568,patrol car,on scene,108
+FIR-1569,fire engine,available,303
+FIR-1570,fire engine,available,243
+PAT-1571,patrol car,available,197
+FIR-1572,fire engine,available,281
+PAT-1573,patrol car,out of service,493
+PAT-1574,patrol car,available,158
+PAT-1575,patrol car,en route,5
+AMB-1576,ambulance,en route,466
+AMB-1577,ambulance,available,137
+FIR-1578,fire engine,out of service,17
+AMB-1579,ambulance,en route,65
+PAT-1580,patrol car,available,278
+FIR-1581,fire engine,available,465
+PAT-1582,patrol car,available,128
+FIR-1583,fire engine,available,182
+FIR-1584,fire engine,on scene,219
+FIR-1585,fire engine,available,136
+PAT-1586,patrol car,available,245
+PAT-1587,patrol car,available,450
+PAT-1588,patrol car,on scene,98
+FIR-1589,fire engine,available,443
+AMB-1590,ambulance,available,408
+PAT-1591,patrol car,available,367
+PAT-1592,patrol car,en route,353
+AMB-1593,ambulance,available,22
+AMB-1594,ambulance,available,473
+PAT-1595,patrol car,out of service,252
+AMB-1596,ambulance,available,159
+AMB-1597,ambulance,en route,302
+FIR-1598,fire engine,en route,367
+FIR-1599,fire engine,en route,407
+AMB-1600,ambulance,available,180
+PAT-1601,patrol car,available,146
+PAT-1602,patrol car,en route,241
+AMB-1603,ambulance,on scene,94
+PAT-1604,patrol car,available,112
+PAT-1605,patrol car,en route,377
+AMB-1606,ambulance,available,171
+AMB-1607,ambulance,available,310
+PAT-1608,patrol car,on scene,377
+PAT-1609,patrol car,en route,289
+AMB-1610,ambulance,out of service,376
+FIR-1611,fire engine,available,357
+AMB-1612,ambulance,en route,40
+FIR-1613,fire engine,available,217
+PAT-1614,patrol car,en route,234
+AMB-1615,ambulance,on scene,402
+FIR-1616,fire engine,available,365
+FIR-1617,fire engine,available,413
+FIR-1618,fire engine,en route,385
+FIR-1619,fire engine,en route,315
+AMB-1620,ambulance,available,52
+PAT-1621,patrol car,available,429
+FIR-1622,fire engine,on scene,401
+PAT-1623,patrol car,en route,489
+AMB-1624,ambulance,available,212
+AMB-1625,ambulance,available,313
+PAT-1626,patrol car,out of service,400
+AMB-1627,ambulance,on scene,388
+FIR-1628,fire engine,available,314
+PAT-1629,patrol car,on scene,134
+FIR-1630,fire engine,available,163
+AMB-1631,ambulance,available,362
+PAT-1632,patrol car,on scene,61
+FIR-1633,fire engine,available,196
+PAT-1634,patrol car,available,122
+FIR-1635,fire engine,available,405
+PAT-1636,patrol car,available,277
+AMB-1637,ambulance,en route,458
+PAT-1638,patrol car,on scene,8
+AMB-1639,ambulance,available,403
+FIR-1640,fire engine,on scene,25
+FIR-1641,fire engine,available,207
+PAT-1642,patrol car,available,111
+PAT-1643,patrol car,available,464
+AMB-1644,ambulance,en route,318
+FIR-1645,fire engine,available,196
+FIR-1646,fire engine,en route,246
+AMB-1647,ambulance,available,31
+AMB-1648,ambulance,available,486
+AMB-1649,ambulance,en route,448
+AMB-1650,ambulance,available,317
+FIR-1651,fire engine,en route,111
+PAT-1652,patrol car,en route,401
+FIR-1653,fire engine,available,482
+AMB-1654,ambulance,en route,464
+AMB-1655,ambulance,en route,102
+PAT-1656,patrol car,on scene,483
+AMB-1657,ambulance,en route,74
+FIR-1658,fire engine,available,2
+AMB-1659,ambulance,available,305
+AMB-1660,ambulance,available,393
+PAT-1661,patrol car,available,492
+PAT-1662,patrol car,available,31
+PAT-1663,patrol car,out of service,375
+FIR-1664,fire engine,en route,300
+PAT-1665,patrol car,available,345
+PAT-1666,patrol car,available,50
+AMB-1667,ambulance,available,242
+PAT-1668,patrol car,available,13
+AMB-1669,ambulance,available,363
+AMB-1670,ambulance,en route,24
+FIR-1671,fire engine,en route,290
+AMB-1672,ambulance,available,460
+FIR-1673,fire engine,en route,276
+PAT-1674,patrol car,available,239
+FIR-1675,fire engine,available,288
+AMB-1676,ambulance,available,289
+PAT-1677,patrol car,available,318
+PAT-1678,patrol car,available,332
+FIR-1679,fire engine,available,455
+FIR-1680,fire engine,available,261
+PAT-1681,patrol car,available,396
+AMB-1682,ambulance,en route,6
+PAT-1683,patrol car,out of service,123
+PAT-1684,patrol car,en route,245
+PAT-1685,patrol car,available,360
+AMB-1686,ambulance,available,173
+AMB-1687,ambulance,en route,438
+AMB-1688,ambulance,available,151
+FIR-1689,fire engine,available,350
+FIR-1690,fire engine,available,157
+FIR-1691,fire engine,out of service,213
+AMB-1692,ambulance,available,446
+AMB-1693,ambulance,available,71
+AMB-1694,ambulance,en route,83
+AMB-1695,ambulance,on scene,292
+PAT-1696,patrol car,available,83
+PAT-1697,patrol car,en route,403
+AMB-1698,ambulance,available,216
+PAT-1699,patrol car,on scene,474
+AMB-1700,ambulance,available,265
+FIR-1701,fire engine,available,425
+FIR-1702,fire engine,available,87
+PAT-1703,patrol car,out of service,111
+AMB-1704,ambulance,available,410
+FIR-1705,fire engine,out of service,490
+FIR-1706,fire engine,en route,283
+PAT-1707,patrol car,available,34
+PAT-1708,patrol car,available,338
+AMB-1709,ambulance,en route,37
+PAT-1710,patrol car,available,174
+FIR-1711,fire engine,on scene,123
+AMB-1712,ambulance,available,470
+AMB-1713,ambulance,available,258
+FIR-1714,fire engine,on scene,312
+AMB-1715,ambulance,on scene,71
+FIR-1716,fire engine,en route,56
+PAT-1717,patrol car,en route,216
+AMB-1718,ambulance,available,94
+FIR-1719,fire engine,on scene,49
+AMB-1720,ambulance,en route,283
+FIR-1721,fire engine,available,258
+FIR-1722,fire engine,available,119
+PAT-1723,patrol car,en route,472
+PAT-1724,patrol car,available,217
+PAT-1725,patrol car,available,404
+PAT-1726,patrol car,available,448
+AMB-1727,ambulance,available,8
+AMB-1728,ambulance,en route,233
+PAT-1729,patrol car,available,186
+FIR-1730,fire engine,available,49
+AMB-1731,ambulance,available,485
+PAT-1732,patrol car,en route,359
+AMB-1733,ambulance,en route,397
+AMB-1734,ambulance,available,355
+FIR-1735,fire engine,available,226
+FIR-1736,fire engine,en route,52
+FIR-1737,fire engine,available,7
+AMB-1738,ambulance,available,193
+AMB-1739,ambulance,available,266
+PAT-1740,patrol car,en route,376
+AMB-1741,ambulance,en route,289
+AMB-1742,ambulance,available,433
+PAT-1743,patrol car,en route,402
+FIR-1744,fire engine,available,410
+AMB-1745,ambulance,en route,422
+FIR-1746,fire engine,available,72
+FIR-1747,fire engine,on scene,305
+AMB-1748,ambulance,en route,202
+PAT-1749,patrol car,available,16
+AMB-1750,ambulance,en route,193
+PAT-1751,patrol car,en route,118
+FIR-1752,fire engine,available,119
+PAT-1753,patrol car,available,394
+PAT-1754,patrol car,on scene,372
+FIR-1755,fire engine,on scene,31
+PAT-1756,patrol car,available,476
+AMB-1757,ambulance,available,441
+AMB-1758,ambulance,available,96
+AMB-1759,ambulance,out of service,436
+PAT-1760,patrol car,available,5
+PAT-1761,patrol car,en route,392
+AMB-1762,ambulance,on scene,462
+FIR-1763,fire engine,en route,363
+AMB-1764,ambulance,en route,370
+FIR-1765,fire engine,available,301
+FIR-1766,fire engine,available,254
+PAT-1767,patrol car,available,433
+FIR-1768,fire engine,on scene,18
+PAT-1769,patrol car,available,317
+PAT-1770,patrol car,available,131
+PAT-1771,patrol car,en route,155
+AMB-1772,ambulance,available,34
+FIR-1773,fire engine,available,65
+PAT-1774,patrol car,available,331
+AMB-1775,ambulance,available,159
+AMB-1776,ambulance,en route,208
+FIR-1777,fire engine,available,492
+FIR-1778,fire engine,available,264
+FIR-1779,fire engine,available,144
+AMB-1780,ambulance,available,295
+AMB-1781,ambulance,available,227
+AMB-1782,ambulance,available,113
+PAT-1783,patrol car,available,355
+AMB-1784,ambulance,out of service,27
+AMB-1785,ambulance,available,288
+PAT-1786,patrol car,available,375
+FIR-1787,fire engine,on scene,104
+AMB-1788,ambulance,on scene,431
+PAT-1789,patrol car,en route,499
+FIR-1790,fire engine,available,490
+AMB-1791,ambulance,available,439
+FIR-1792,fire engine,on scene,398
+PAT-1793,patrol car,available,54
+FIR-1794,fire engine,en route,483
+AMB-1795,ambulance,available,273
+AMB-1796,ambulance,on scene,119
+AMB-1797,ambulance,en route,233
+AMB-1798,ambulance,available,440
+AMB-1799,ambulance,out of service,108
+FIR-1800,fire engine,available,440
+FIR-1801,fire engine,en route,379
+AMB-1802,ambulance,available,202
+FIR-1803,fire engine,en route,209
+FIR-1804,fire engine,on scene,30
+PAT-1805,patrol car,available,369
+PAT-1806,patrol car,on scene,248
+PAT-1807,patrol car,available,353
+PAT-1808,patrol car,en route,455
+PAT-1809,patrol car,available,360
+FIR-1810,fire engine,available,1
+PAT-1811,patrol car,available,207
+PAT-1812,patrol car,on scene,144
+PAT-1813,patrol car,out of service,459
+AMB-1814,ambulance,available,262
+PAT-1815,patrol car,available,177
+AMB-1816,ambulance,available,110
+AMB-1817,ambulance,available,262
+AMB-1818,ambulance,en route,159
+FIR-1819,fire engine,en route,141
+PAT-1820,patrol car,en route,479
+PAT-1821,patrol car,available,474
+FIR-1822,fire engine,on scene,225
+FIR-1823,fire engine,available,227
+AMB-1824,ambulance,on scene,88
+AMB-1825,ambulance,available,172
+PAT-1826,patrol car,on scene,391
+AMB-1827,ambulance,available,176
+PAT-1828,patrol car,on scene,229
+FIR-1829,fire engine,en route,413
+AMB-1830,ambulance,en route,189
+PAT-1831,patrol car,out of service,145
+PAT-1832,patrol car,available,70
+FIR-1833,fire engine,on scene,184
+PAT-1834,patrol car,on scene,433
+PAT-1835,patrol car,en route,213
+FIR-1836,fire engine,out of service,425
+AMB-1837,ambulance,en route,169
+FIR-1838,fire engine,available,137
+AMB-1839,ambulance,available,31
+FIR-1840,fire engine,out of service,327
+PAT-1841,patrol car,en route,418
+PAT-1842,patrol car,available,463
+AMB-1843,ambulance,available,177
+PAT-1844,patrol car,available,477
+PAT-1845,patrol car,on scene,462
+AMB-1846,ambulance,on scene,231
+PAT-1847,patrol car,en route,53
+PAT-1848,patrol car,available,478
+AMB-1849,ambulance,en route,128
+FIR-1850,fire engine,en route,230
+PAT-1851,patrol car,available,254
+AMB-1852,ambulance,on scene,38
+PAT-1853,patrol car,out of service,214
+AMB-1854,ambulance,on scene,232
+AMB-1855,ambulance,out of service,185
+PAT-1856,patrol car,available,74
+FIR-1857,fire engine,on scene,467
+FIR-1858,fire engine,en route,299
+AMB-1859,ambulance,en route,303
+PAT-1860,patrol car,on scene,327
+FIR-1861,fire engine,available,477
+FIR-1862,fire engine,out of service,95
+AMB-1863,ambulance,available,454
+FIR-1864,fire engine,on scene,14
+AMB-1865,ambulance,available,159
+PAT-1866,patrol car,available,279
+FIR-1867,fire engine,en route,69
+PAT-1868,patrol car,available,31
+PAT-1869,patrol car,on scene,228
+FIR-1870,fire engine,available,249
+FIR-1871,fire engine,on scene,130
+FIR-1872,fire engine,en route,242
+FIR-1873,fire engine,out of service,329
+FIR-1874,fire engine,available,268
+FIR-1875,fire engine,available,243
+FIR-1876,fire engine,available,299
+AMB-1877,ambulance,on scene,437
+PAT-1878,patrol car,available,78
+PAT-1879,patrol car,available,20
+PAT-1880,patrol car,on scene,307
+FIR-1881,fire engine,available,483
+AMB-1882,ambulance,available,154
+PAT-1883,patrol car,available,99
+PAT-1884,patrol car,available,444
+FIR-1885,fire engine,available,199
+AMB-1886,ambulance,on scene,410
+AMB-1887,ambulance,available,6
+FIR-1888,fire engine,on scene,337
+PAT-1889,patrol car,en route,263
+PAT-1890,patrol car,on scene,35
+PAT-1891,patrol car,en route,277
+FIR-1892,fire engine,available,210
+AMB-1893,ambulance,available,22
+PAT-1894,patrol car,on scene,338
+PAT-1895,patrol car,available,157
+FIR-1896,fire engine,en route,208
+PAT-1897,patrol car,available,390
+AMB-1898,ambulance,available,104
+AMB-1899,ambulance,on scene,102
+AMB-1900,ambulance,on scene,430
+PAT-1901,patrol car,on scene,189
+AMB-1902,ambulance,on scene,235
+AMB-1903,ambulance,en route,95
+AMB-1904,ambulance,en route,433
+AMB-1905,ambulance,on scene,195
+FIR-1906,fire engine,en route,58
+PAT-1907,patrol car,out of service,474
+AMB-1908,ambulance,available,287
+AMB-1909,ambulance,available,199
+FIR-1910,fire engine,available,497
+PAT-1911,patrol car,on scene,270
+AMB-1912,ambulance,available,239
+AMB-1913,ambulance,available,7
+PAT-1914,patrol car,on scene,123
+PAT-1915,patrol car,en route,387
+FIR-1916,fire engine,available,26
+FIR-1917,fire engine,available,98
+PAT-1918,patrol car,on scene,498
+FIR-1919,fire engine,available,188
+AMB-1920,ambulance,available,226
+AMB-1921,ambulance,on scene,240
+FIR-1922,fire engine,on scene,175
+PAT-1923,patrol car,available,281
+FIR-1924,fire engine,available,210
+FIR-1925,fire engine,en route,210
+AMB-1926,ambulance,available,384
+FIR-1927,fire engine,available,106
+FIR-1928,fire engine,available,140
+FIR-1929,fire engine,available,435
+AMB-1930,ambulance,available,227
+FIR-1931,fire engine,en route,9
+PAT-1932,patrol car,out of service,490
+AMB-1933,ambulance,on scene,95
+PAT-1934,patrol car,available,348
+FIR-1935,fire engine,available,352
+AMB-1936,ambulance,on scene,225
+AMB-1937,ambulance,en route,54
+FIR-1938,fire engine,available,327
+FIR-1939,fire engine,available,258
+PAT-1940,patrol car,available,380
+FIR-1941,fire engine,available,470
+FIR-1942,fire engine,available,347
+AMB-1943,ambulance,on scene,351
+FIR-1944,fire engine,en route,398
+PAT-1945,patrol car,available,361
+FIR-1946,fire engine,available,185
+AMB-1947,ambulance,en route,382
+PAT-1948,patrol car,available,183
+AMB-1949,ambulance,available,272
+FIR-1950,fire engine,on scene,483
+FIR-1951,fire engine,en route,213
+PAT-1952,patrol car,available,208
+FIR-1953,fire engine,available,370
+PAT-1954,patrol car,on scene,331
+AMB-1955,ambulance,en route,64
+FIR-1956,fire engine,en route,451
+FIR-1957,fire engine,available,62
+PAT-1958,patrol car,available,354
+FIR-1959,fire engine,en route,20
+PAT-1960,patrol car,available,244
+AMB-1961,ambulance,available,267
+FIR-1962,fire engine,available,447
+AMB-1963,ambulance,en route,91
+PAT-1964,patrol car,on scene,36
+FIR-1965,fire engine,on scene,488
+FIR-1966,fire engine,out of service,155
+AMB-1967,ambulance,available,138
+AMB-1968,ambulance,available,177
+AMB-1969,ambulance,en route,240
+FIR-1970,fire engine,available,412
+PAT-1971,patrol car,on scene,222
+AMB-1972,ambulance,available,148
+FIR-1973,fire engine,en route,269
+FIR-1974,fire engine,en route,341
+FIR-1975,fire engine,en route,403
+PAT-1976,patrol car,on scene,9
+AMB-1977,ambulance,available,172
+PAT-1978,patrol car,available,107
+AMB-1979,ambulance,available,127
+PAT-1980,patrol car,available,401
+AMB-1981,ambulance,available,276
+FIR-1982,fire engine,available,115
+FIR-1983,fire engine,available,183
+PAT-1984,patrol car,available,110
+PAT-1985,patrol car,en route,233
+FIR-1986,fire engine,on scene,203
+AMB-1987,ambulance,available,144
+FIR-1988,fire engine,available,327
+AMB-1989,ambulance,en route,481
+PAT-1990,patrol car,available,146
+PAT-1991,patrol car,en route,154
+FIR-1992,fire engine,en route,296
+FIR-1993,fire engine,en route,264
+FIR-1994,fire engine,en route,132
+AMB-1995,ambulance,en route,209
+PAT-1996,patrol car,en route,435
+AMB-1997,ambulance,available,258
+PAT-1998,patrol car,available,133
+PAT-1999,patrol car,out of service,277
+PAT-2000,patrol car,en route,269

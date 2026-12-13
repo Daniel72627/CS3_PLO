@@ -1,0 +1,1 @@
+Independent Python verification of provided data: 10000 calls in severity/arrival order; 1104 valid nearest-unit assignments with legal shortest routes; 8896 unassigned calls; 0 available units remaining. All checks passed. This is not the official instructor output diff.

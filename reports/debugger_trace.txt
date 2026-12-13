@@ -1,0 +1,67 @@
+
+BEFORE: original route representation
+Initializing jdb ...
+> stop at RouteDebug:7
+stop at RouteDebug:7
+Deferring breakpoint RouteDebug:7.
+It will be set after the class is loaded.
+> run
+run
+run RouteDebug
+Set uncaught java.lang.Throwable
+Set deferred uncaught java.lang.Throwable
+> 
+VM Started: Set deferred breakpoint RouteDebug:7
+Before: [0, 1]
+
+Breakpoint hit: "thread=main", RouteDebug.main(), line=7 bci=42
+
+main[1] locals
+locals
+Method arguments:
+args = instance of java.lang.String[0] (id=569)
+Local variables:
+network = instance of RoadNetwork(id=570)
+route = instance of RoadNetwork$Route(id=571)
+main[1] print route.path()
+print route.path()
+ route.path() = "[0, 1]"
+main[1] cont
+cont
+> After: [] / 1.0
+
+The application exited
+
+AFTER: defensive copy
+Initializing jdb ...
+> stop at RouteDebug:7
+stop at RouteDebug:7
+Deferring breakpoint RouteDebug:7.
+It will be set after the class is loaded.
+> run
+run
+run RouteDebug
+Set uncaught java.lang.Throwable
+Set deferred uncaught java.lang.Throwable
+> 
+VM Started: Set deferred breakpoint RouteDebug:7
+Before: [0, 1]
+
+Breakpoint hit: "thread=main", RouteDebug.main(), line=7 bci=42
+
+main[1] locals
+locals
+Method arguments:
+args = instance of java.lang.String[0] (id=571)
+Local variables:
+network = instance of RoadNetwork(id=572)
+route = instance of RoadNetwork$Route(id=573)
+main[1] print route.path()
+print route.path()
+ route.path() = "[0, 1]"
+main[1] cont
+cont
+> Mutation rejected
+After: [0, 1] / 1.0
+
+The application exited

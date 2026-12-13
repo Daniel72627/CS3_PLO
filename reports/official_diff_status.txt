@@ -1,0 +1,4 @@
+Official comparison NOT RUN.
+Missing instructor files: data/calls_small.csv and data/expected_output.txt.
+Once both files are available, run: bash scripts/verify-dispatch.sh official
+The separate hand-checked local comparison passed with no differences (reports/local_diff.txt). It is not the instructor's official comparison.
